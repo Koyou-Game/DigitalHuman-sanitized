@@ -1,0 +1,61 @@
+---
+description: Unity C# scripts use #region to group methods and fields by category
+globs: **/*.cs
+alwaysApply: false
+---
+
+# Unity C# Region 归类
+
+所有 Unity C# 脚本中的方法、字段按所属类别放入对应的 `#region` 中，便于折叠与阅读。
+
+## 常用 region 约定
+
+1. **#region MonoBehaviour**  
+   生命周期与 Unity 回调：`Awake`, `Start`, `OnEnable`, `OnDisable`, `OnDestroy`, `Update`, `FixedUpdate`, `LateUpdate`, `OnValidate` 等。
+
+2. **#region &lt;功能名&gt;**  
+   与某一功能相关的私有/内部方法（如 `#region Slider`、`#region Input`、`#region Animation`）。每个功能一块 region，名字与职责一致。
+
+3. **#region &lt;类名/View 名&gt;**  
+   当前类对外的数据与 API：序列化字段（`[SerializeField]`）、公共属性、事件。可视为「这个 View/Component 的字段与公开接口」。
+
+## 顺序建议
+
+从上到下：先生命周期（MonoBehaviour），再各功能 region（按逻辑顺序），最后是字段与公开 API（类名 region）。
+
+## 示例
+
+```csharp
+public class QuestionView : MonoBehaviour
+{
+    #region MonoBehaviour
+
+    private void Awake() { ... }
+    private void OnDestroy() { ... }
+#if UNITY_EDITOR
+    private void OnValidate() { ... }
+#endif
+
+    #endregion
+
+    #region Slider
+
+    private void OnSliderValueChanged(int newValue) { ... }
+
+    #endregion
+
+    #region QuestionView
+
+    [SerializeField] private HorizontalDiscSlider _slider;
+    [SerializeField] private Text leftText;
+    [SerializeField] private int value;
+
+    public int Value => ...;
+    public event Action<int> ValueChanged;
+
+    #endregion
+}
+```
+
+- 无明确功能归属的私有方法，可放入与调用方相同的 region，或单独 `#region Private Methods`。
+- 嵌套类、内部枚举等可放在类名 region 内或单独 region。

@@ -1,0 +1,33 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/PortraitV3/UI/MainStyleSheet.uss?fileID=7433441132597879392&amp;guid=1ddd06fc3d8309c4aa4b273acad211cc&amp;type=3#MainStyleSheet" />
+    <ui:VisualElement name="Container" class="resultPageRoot">
+        <ui:VisualElement name="Card" class="resultCard" style="height: 100%;">
+            <ui:VisualElement name="TitleBlock" class="resultTitleBlock" style="margin-bottom: 0;">
+                <ui:VisualElement name="TitleAccentDot" class="resultTitleDot" />
+                <ui:Label text="情志交织" name="MainTitle" picking-mode="Ignore" class="resultMainTitle" style="-unity-font-style: normal; font-size: 150px;" />
+            </ui:VisualElement>
+            <ui:VisualElement name="CardBody" class="resultCardBody" style="margin-top: 22px; padding-right: 77px; padding-left: 77px;">
+                <ui:VisualElement name="Portrait" class="resultPortrait" style="height: 827px; background-image: url(&quot;project://database/Assets/_ProjectAssets/UI/Icons/ComfyUI_00875_.png?fileID=2800000&amp;guid=a1fe57f233149b345a059ceb03b59d21&amp;type=3#ComfyUI_00875_&quot;); margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; border-top-left-radius: 40px; border-top-right-radius: 40px; border-bottom-right-radius: 40px; border-bottom-left-radius: 40px; -unity-background-scale-mode: scale-and-crop;" />
+                <ui:VisualElement name="CenterHeader" class="resultDataRow" style="margin-top: 32px; margin-bottom: 0;">
+                    <ui:VisualElement name="CenterHeaderItemFace" class="resultDataColumn">
+                        <ui:Label text="面部识别" class="centerHeaderItemTitle" />
+                        <ui:Label text="平静" name="HeaderFaceValue" class="centerHeaderItemValue" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="CenterHeaderItemSubjective" class="resultDataColumn">
+                        <ui:Label text="主观量表" class="centerHeaderItemTitle" />
+                        <ui:Label text="焦虑" name="HeaderSubjectiveValue" class="centerHeaderItemValue" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="CenterHeaderItemColor" class="resultDataColumn">
+                        <ui:Label text="情绪色彩" class="centerHeaderItemTitle" />
+                        <ui:Label text="★" name="HeaderColorValue" class="centerHeaderItemValue resultColorGlyph" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="CenterHeaderItemShape" class="resultDataColumn">
+                        <ui:Label text="情绪图形" class="centerHeaderItemTitle" />
+                        <ui:Label text="◇" name="HeaderShapeValue" class="centerHeaderItemValue resultShapeGlyph" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:Label text="先温柔地对自己说：&quot;我允许自己同时拥有平静的外表和焦虑的内心。&quot;不评判这份矛盾。" name="AdviceText" class="resultAdviceText" style="margin-top: 61px;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

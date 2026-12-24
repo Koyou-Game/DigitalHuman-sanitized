@@ -1,0 +1,120 @@
+{
+  "1": {
+    "inputs": {
+      "image": "ComfyUI_00023_.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image"
+    }
+  },
+  "8": {
+    "inputs": {
+      "preset_repo_id": "NTQAI/pedestrian_gender_recognition",
+      "manual_repo_id": "",
+      "device_mode": "AUTO"
+    },
+    "class_type": "ImpactHFTransformersClassifierProvider",
+    "_meta": {
+      "title": "HF Transformers Classifier Provider"
+    }
+  },
+  "9": {
+    "inputs": {
+      "preset_expr": "#Female < #Male",
+      "manual_expr": "",
+      "classifier": [
+        "8",
+        0
+      ],
+      "segs": [
+        "11",
+        0
+      ],
+      "ref_image_opt": [
+        "1",
+        0
+      ]
+    },
+    "class_type": "ImpactSEGSClassify",
+    "_meta": {
+      "title": "SEGS Classify"
+    }
+  },
+  "10": {
+    "inputs": {
+      "text_0": "Male",
+      "text_1": "Female",
+      "text": [
+        "9",
+        2
+      ]
+    },
+    "class_type": "ShowText|pysssss",
+    "_meta": {
+      "title": "Show Text 🐍"
+    }
+  },
+  "11": {
+    "inputs": {
+      "bbox_threshold": 0.5,
+      "bbox_dilation": 0,
+      "crop_factor": 3,
+      "drop_size": 10,
+      "sub_threshold": 0.5,
+      "sub_dilation": 0,
+      "sub_bbox_expansion": 0,
+      "sam_mask_hint_threshold": 0.7,
+      "post_dilation": 0,
+      "bbox_detector": [
+        "12",
+        0
+      ],
+      "image": [
+        "1",
+        0
+      ]
+    },
+    "class_type": "ImpactSimpleDetectorSEGS",
+    "_meta": {
+      "title": "Simple Detector (SEGS)"
+    }
+  },
+  "12": {
+    "inputs": {
+      "model_name": "bbox/face_yolov8m.pt"
+    },
+    "class_type": "UltralyticsDetectorProvider",
+    "_meta": {
+      "title": "UltralyticsDetectorProvider"
+    }
+  },
+  "13": {
+    "inputs": {
+      "alpha_mode": true,
+      "min_alpha": 0.2,
+      "segs": [
+        "9",
+        0
+      ]
+    },
+    "class_type": "SEGSPreview",
+    "_meta": {
+      "title": "SEGSPreview"
+    }
+  },
+  "14": {
+    "inputs": {
+      "alpha_mode": true,
+      "min_alpha": 0.2,
+      "segs": [
+        "9",
+        1
+      ]
+    },
+    "class_type": "SEGSPreview",
+    "_meta": {
+      "title": "SEGSPreview"
+    }
+  }
+}

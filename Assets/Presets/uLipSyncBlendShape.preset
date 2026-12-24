@@ -1,0 +1,136 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!181963792 &2655988077585873504
+Preset:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: uLipSyncBlendShape
+  m_TargetType:
+    m_NativeTypeID: 114
+    m_ManagedTypePPtr: {fileID: 11500000, guid: 2163de355e8fd8e4b83b631e07455323, type: 3}
+    m_ManagedTypeFallback: 
+  m_Properties:
+  - target: {fileID: 0}
+    propertyPath: m_Enabled
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_EditorHideFlags
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_EditorClassIdentifier
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: updateMethod
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: skinnedMeshRenderer
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: blendShapes.Array.size
+    value: 6
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: blendShapes.Array.data[0].phoneme
+    value: A
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: blendShapes.Array.data[0].index
+    value: 17
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: blendShapes.Array.data[0].maxWeight
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: blendShapes.Array.data[1].phoneme
+    value: E
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: blendShapes.Array.data[1].index
+    value: 18
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: blendShapes.Array.data[1].maxWeight
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: blendShapes.Array.data[2].phoneme
+    value: I
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: blendShapes.Array.data[2].index
+    value: 19
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: blendShapes.Array.data[2].maxWeight
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: blendShapes.Array.data[3].phoneme
+    value: O
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: blendShapes.Array.data[3].index
+    value: 20
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: blendShapes.Array.data[3].maxWeight
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: blendShapes.Array.data[4].phoneme
+    value: U
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: blendShapes.Array.data[4].index
+    value: 21
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: blendShapes.Array.data[4].maxWeight
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: blendShapes.Array.data[5].phoneme
+    value: N
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: blendShapes.Array.data[5].index
+    value: 22
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: blendShapes.Array.data[5].maxWeight
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: maxBlendShapeValue
+    value: 100
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: minVolume
+    value: -2.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: maxVolume
+    value: -1.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: smoothness
+    value: 0.101
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: usePhonemeBlend
+    value: 1
+    objectReference: {fileID: 0}
+  m_ExcludedProperties: []
+  m_CoupledType:
+    m_NativeTypeID: 0
+    m_ManagedTypePPtr: {fileID: 0}
+    m_ManagedTypeFallback: 
+  m_CoupledProperties: []

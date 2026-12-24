@@ -1,0 +1,208 @@
+﻿{
+  "1dea0736-dab3-4b81-b143-9388a70a0799": {
+    "prompt": [
+      27,
+      "1dea0736-dab3-4b81-b143-9388a70a0799",
+      {
+        "1": {
+          "inputs": {
+            "actions": "emotion",
+            "detector_backend": "mtcnn",
+            "images": [
+              "2",
+              0
+            ]
+          },
+          "class_type": "DeepfaceAnalyze",
+          "_meta": {
+            "title": "Deepface Analyze"
+          }
+        },
+        "2": {
+          "inputs": {
+            "image": "emotion_detect (2).png"
+          },
+          "class_type": "LoadImage",
+          "_meta": {
+            "title": "Load Image"
+          }
+        },
+        "3": {
+          "inputs": {
+            "output": "",
+            "source": [
+              "1",
+              0
+            ]
+          },
+          "class_type": "Display Any (rgthree)",
+          "_meta": {
+            "title": "Display Any (rgthree)"
+          }
+        }
+      },
+      {},
+      [
+        "3"
+      ]
+    ],
+    "outputs": {
+      "3": {
+        "text": [
+          "[[{'emotion': {'angry': 12.307973206043243, 'disgust': 8.060155778366607e-05, 'fear': 19.54350620508194, 'happy': 0.038601833512075245, 'sad': 9.13904756307602, 'surprise': 5.816831439733505, 'neutral': 53.15396189689636}, 'dominant_emotion': 'neutral', 'region': {'x': 1335, 'y': 665, 'w': 380, 'h': 414, 'left_eye': (1568, 849), 'right_eye': (1401, 852)}, 'face_confidence': 1.0}]]"
+        ]
+      }
+    },
+    "status": {
+      "status_str": "success",
+      "completed": true,
+      "messages": [
+        [
+          "execution_start",
+          {
+            "prompt_id": "1dea0736-dab3-4b81-b143-9388a70a0799",
+            "timestamp": 1748833347627
+          }
+        ],
+        [
+          "execution_cached",
+          {
+            "nodes": [],
+            "prompt_id": "1dea0736-dab3-4b81-b143-9388a70a0799",
+            "timestamp": 1748833347645
+          }
+        ],
+        [
+          "execution_success",
+          {
+            "prompt_id": "1dea0736-dab3-4b81-b143-9388a70a0799",
+            "timestamp": 1748833386386
+          }
+        ]
+      ]
+    },
+    "meta": {
+      "3": {
+        "node_id": "3",
+        "display_node": "3",
+        "parent_node": null,
+        "real_node_id": "3"
+      }
+    }
+  }
+}
+
+
+{
+  "prompt": [
+    27,
+    "1dea0736-dab3-4b81-b143-9388a70a0799",
+    {
+      "1": {
+        "inputs": {
+          "actions": "emotion",
+          "detector_backend": "mtcnn",
+          "images": [
+            "2",
+            0
+          ]
+        },
+        "class_type": "DeepfaceAnalyze",
+        "_meta": {
+          "title": "Deepface Analyze"
+        }
+      },
+      "2": {
+        "inputs": {
+          "image": "emotion_detect (2).png"
+        },
+        "class_type": "LoadImage",
+        "_meta": {
+          "title": "Load Image"
+        }
+      },
+      "3": {
+        "inputs": {
+          "output": "",
+          "source": [
+            "1",
+            0
+          ]
+        },
+        "class_type": "Display Any (rgthree)",
+        "_meta": {
+          "title": "Display Any (rgthree)"
+        }
+      }
+    },
+    {},
+    [
+      "3"
+    ]
+  ],
+  "outputs": {
+    "3": {
+      "text": [
+        "[[{'emotion': {'angry': 12.307973206043243, 'disgust': 8.060155778366607e-05, 'fear': 19.54350620508194, 'happy': 0.038601833512075245, 'sad': 9.13904756307602, 'surprise': 5.816831439733505, 'neutral': 53.15396189689636}, 'dominant_emotion': 'neutral', 'region': {'x': 1335, 'y': 665, 'w': 380, 'h': 414, 'left_eye': (1568, 849), 'right_eye': (1401, 852)}, 'face_confidence': 1.0}]]"
+      ]
+    }
+  },
+  "status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "1dea0736-dab3-4b81-b143-9388a70a0799",
+          "timestamp": 1748833347627
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [],
+          "prompt_id": "1dea0736-dab3-4b81-b143-9388a70a0799",
+          "timestamp": 1748833347645
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "1dea0736-dab3-4b81-b143-9388a70a0799",
+          "timestamp": 1748833386386
+        }
+      ]
+    ]
+  },
+  "meta": {
+    "3": {
+      "node_id": "3",
+      "display_node": "3",
+      "parent_node": null,
+      "real_node_id": "3"
+    }
+  }
+}
+
+
+{
+  "3": {
+    "text": [
+      "[[{'emotion': {'angry': 12.307973206043243, 'disgust': 8.060155778366607e-05, 'fear': 19.54350620508194, 'happy': 0.038601833512075245, 'sad': 9.13904756307602, 'surprise': 5.816831439733505, 'neutral': 53.15396189689636}, 'dominant_emotion': 'neutral', 'region': {'x': 1335, 'y': 665, 'w': 380, 'h': 414, 'left_eye': (1568, 849), 'right_eye': (1401, 852)}, 'face_confidence': 1.0}]]"
+    ]
+  }
+}
+
+{
+  "text": [
+    "[[{'emotion': {'angry': 12.307973206043243, 'disgust': 8.060155778366607e-05, 'fear': 19.54350620508194, 'happy': 0.038601833512075245, 'sad': 9.13904756307602, 'surprise': 5.816831439733505, 'neutral': 53.15396189689636}, 'dominant_emotion': 'neutral', 'region': {'x': 1335, 'y': 665, 'w': 380, 'h': 414, 'left_eye': (1568, 849), 'right_eye': (1401, 852)}, 'face_confidence': 1.0}]]"
+  ]
+}
+
+A{
+  a: {
+    b: 2
+  },{
+  J
+}}

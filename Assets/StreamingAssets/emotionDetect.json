@@ -1,0 +1,38 @@
+{
+  "1": {
+    "inputs": {
+      "actions": "emotion",
+      "detector_backend": "mtcnn",
+      "images": [
+        "2",
+        0
+      ]
+    },
+    "class_type": "DeepfaceAnalyze",
+    "_meta": {
+      "title": "Deepface Analyze"
+    }
+  },
+  "2": {
+    "inputs": {
+      "image": "screenshot_20260308_141959.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image"
+    }
+  },
+  "3": {
+    "inputs": {
+      "output": "",
+      "source": [
+        "1",
+        0
+      ]
+    },
+    "class_type": "Display Any (rgthree)",
+    "_meta": {
+      "title": "Display Any (rgthree)"
+    }
+  }
+}

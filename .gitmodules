@@ -1,0 +1,15 @@
+[submodule "Assets/Dependencies/Koyou/Frameworks"]
+	path = Assets/Dependencies/Koyou/Frameworks
+	url = git@github.com:Koyou-Game/Unity.Frameworks.git
+[submodule "Assets/Dependencies/Koyou/Commons"]
+	path = Assets/Dependencies/Koyou/Commons
+	url = git@github.com:Koyou-Game/Unity.Common.git
+[submodule "Assets/Dependencies/Koyou/ComfyUI"]
+	path = Assets/Dependencies/Koyou/ComfyUI
+	url = git@github.com:Koyou-Game/Unity.ComfyUI.git
+[submodule "Assets/Dependencies/Koyou/Reactives"]
+	path = Assets/Dependencies/Koyou/Reactives
+	url = git@github.com:Koyou-Game/Unity.Reactives.git
+[submodule "Assets/Dependencies/Koyou/AiChats"]
+	path = Assets/Dependencies/Koyou/AiChats
+	url = git@github.com:Koyou-Game/Unity.AiChats.git
